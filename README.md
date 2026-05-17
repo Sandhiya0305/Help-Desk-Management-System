@@ -59,7 +59,7 @@ If you are using an IDE like VS Code or IntelliJ, make sure the MySQL JDBC drive
 
 ## Current Implementation
 
-- `HelpDeskSystem` is the entry point and opens a JDBC connection to `jdbc:mysql://localhost:3306/helpdeskdb` using `root/root`.
+- `HelpDeskSystem` is the entry point and opens a JDBC connection using values loaded from `.env` or environment variables.
 - The main menu supports user registration, user login, agent login, admin login, and exit.
 - `User` handles user registration, authentication, and the user menu.
 - Logged-in users can create tickets and view ticket status.
@@ -70,6 +70,6 @@ If you are using an IDE like VS Code or IntelliJ, make sure the MySQL JDBC drive
 
 ## Notes
 
-- The project currently uses plain text passwords and hardcoded database credentials.
+- The project uses hashed passwords and loads database configuration from `.env` or environment variables.
 - Ticket numbers are generated in code, and some ticket lookup/update paths depend on the current database schema.
 - The code expects the MySQL JDBC driver to be available at runtime.
