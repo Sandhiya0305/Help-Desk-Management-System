@@ -1,0 +1,7 @@
+.env
+*.classpath
+*.project
+lib/*.jar
+*.class
+bin/
+out/
